@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subalakshmi K | Developer Portfolio</title>
+<meta name="description" content="Subalakshmi K - Computer Science student exploring Cloud, DevOps, AI and Full Stack Development.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{
+  --bg:#080914;--card:#12172b;--cyan:#67e8f9;
+  --purple:#a78bfa;--pink:#fb8acb;--white:#f5f5ff;
+  --muted:#a5abc5;--border:#ffffff18;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ font-family:Manrope,sans-serif;color:var(--white);
+ background:radial-gradient(circle at 15% 10%,#30215b55,transparent 30%),
+ radial-gradient(circle at 90% 45%,#087b9250,transparent 28%),var(--bg);
+ overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,90%);margin:auto}
+nav{
+ position:sticky;top:0;z-index:100;
+ background:#080914d9;backdrop-filter:blur(18px);
+ border-bottom:1px solid var(--border);
+}
+.nav-inner{height:75px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:23px;font-weight:800}
+.logo span{color:var(--cyan)}
+.nav-links{display:flex;gap:27px;color:var(--muted);font-size:13px}
+.nav-links a:hover{color:var(--cyan)}
+.menu{display:none;background:none;border:0;color:white;font-size:23px}
+.hero{
+ min-height:88vh;display:grid;grid-template-columns:1.1fr .9fr;
+ align-items:center;gap:45px;padding:70px 0;
+}
+.status{font:12px "Space Mono";color:var(--cyan);letter-spacing:2px}
+.status:before{content:"● ";color:#65efad}
+h1{font-size:clamp(45px,7vw,78px);line-height:1.08;
+ letter-spacing:-4px;margin:25px 0}
+.gradient{
+ background:linear-gradient(100deg,var(--cyan),var(--purple),var(--pink));
+ color:transparent;background-clip:text;
+}
+.hero p{color:var(--muted);line-height:1.9;max-width:570px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:13px 20px;border-radius:12px;border:1px solid var(--border);
+ font-size:13px;font-weight:800;display:inline-flex;gap:10px;align-items:center;
+ transition:.3s}
+.btn.primary{background:linear-gradient(110deg,var(--cyan),var(--purple));color:#080914;border:0}
+.btn:hover{transform:translateY(-5px);box-shadow:0 10px 35px #67e8f933}
+.socials{display:flex;gap:22px;margin-top:28px;color:var(--muted);font-size:21px}
+.socials a:hover{color:var(--cyan)}
+.visual{height:410px;display:grid;place-items:center;position:relative;perspective:900px}
+.ring{position:absolute;width:310px;height:310px;border:1px solid #67e8f955;
+ border-radius:50%;animation:spin 25s linear infinite}
+.ring:before{content:"";position:absolute;inset:25px;border:1px dashed #a78bfa77;border-radius:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.profile{
+ width:270px;text-align:center;padding:30px 20px;
+ border:1px solid #ffffff30;border-radius:25px;
+ background:linear-gradient(145deg,#242b49,#111426);
+ box-shadow:20px 25px 65px #0009;
+ transform:rotateY(-9deg) rotateX(5deg);
+ animation:float 5s ease-in-out infinite;
+}
+@keyframes float{50%{transform:rotateY(5deg) translateY(-15px)}}
+.avatar{
+ width:90px;height:90px;margin:0 auto 17px;border-radius:25px;
+ display:grid;place-items:center;font-size:35px;font-weight:800;color:#101326;
+ background:linear-gradient(135deg,var(--cyan),var(--purple),var(--pink));
+}
+.profile h2{font-size:20px}.profile p{font:10px "Space Mono";margin-top:8px}
+.stats{display:flex;justify-content:space-around;margin-top:23px}
+.stats strong{display:block;color:var(--cyan)}
+.stats small{font-size:10px;color:var(--muted)}
+.float-icon{
+ position:absolute;width:52px;height:52px;border-radius:16px;
+ display:grid;place-items:center;font-size:24px;
+ background:#1a2039;border:1px solid var(--border);
+ box-shadow:0 10px 30px #0008;animation:bob 4s infinite ease-in-out;
+}
+.f1{top:25px;left:15px;color:var(--cyan)}
+.f2{top:85px;right:5px;color:var(--purple);animation-delay:-1s}
+.f3{bottom:45px;left:20px;color:var(--pink);animation-delay:-2s}
+.f4{bottom:30px;right:20px;color:#6be9a8}
+@keyframes bob{50%{transform:translateY(-13px) rotate(8deg)}}
+section{padding:85px 0;scroll-margin-top:75px}
+.kicker{font:12px "Space Mono";color:var(--cyan);letter-spacing:2px}
+.section-title{font-size:clamp(30px,5vw,48px);letter-spacing:-2px;margin:14px 0}
+.section-desc{color:var(--muted);line-height:1.9;max-width:680px;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+ background:linear-gradient(145deg,#171d35,#101426);
+ border:1px solid var(--border);border-radius:19px;padding:25px;
+ transition:.3s;
+}
+.card:hover{transform:translateY(-8px);border-color:#67e8f977;box-shadow:0 15px 40px #0005}
+.card i{font-size:25px;color:var(--cyan)}
+.card h3{font-size:17px;margin:17px 0 10px}
+.card p{font-size:13px;line-height:1.8;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.chip{font:11px "Space Mono";padding:8px 11px;border-radius:8px;
+ border:1px solid var(--border);color:#d8ddf5;background:#ffffff07}
+.project-link{display:inline-block;margin-top:18px;color:var(--cyan);font:11px "Space Mono"}
+.project-link:hover{color:var(--pink)}
+.project-tag{font:10px "Space Mono";color:var(--purple)}
+.timeline{border-left:1px solid #67e8f966;padding-left:25px;margin-left:8px}
+.timeline-item{position:relative;margin:0 0 27px}
+.timeline-item:before{content:"";position:absolute;left:-31px;top:4px;
+ width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}
+.timeline-item h3{font-size:16px;margin:7px 0}
+.timeline-item p{color:var(--muted);font-size:13px;line-height:1.8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact-link{display:flex;align-items:center;gap:13px;margin-top:15px;
+ padding:15px;border:1px solid var(--border);border-radius:12px;color:var(--muted);
+ overflow-wrap:anywhere}
+.contact-link i{color:var(--cyan)}
+footer{padding:25px 0;border-top:1px solid var(--border);color:var(--muted);font:11px "Space Mono"}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+.reveal.show{opacity:1;transform:translateY(0)}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;padding-top:55px}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .nav-links{display:none;position:absolute;top:75px;left:0;right:0;
+ background:#101426;padding:22px;flex-direction:column}
+ .nav-links.open{display:flex}.menu{display:block}
+}
+@media(max-width:550px){
+ .grid{grid-template-columns:1fr}
+ h1{letter-spacing:-2px}
+ .visual{transform:scale(.88);margin:-15px 0}
+ section{padding:65px 0}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<nav>
+ <div class="container nav-inner">
+  <a href="#home" class="logo">SUBA<span>.</span></a>
+  <div class="nav-links" id="navLinks">
+   <a href="#about">About</a><a href="#skills">Skills</a>
+   <a href="#projects">Projects</a><a href="#journey">Journey</a>
+   <a href="#contact">Contact</a>
+  </div>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+ </div>
+</nav>
+
+<main class="container">
+<section class="hero" id="home">
+ <div class="reveal">
+  <div class="status">OPEN TO LEARNING & OPPORTUNITIES</div>
+  <h1>Building the<br><span class="gradient">digital future.</span></h1>
+  <p>Hey, I'm <strong>Subalakshmi K.</strong> — a Computer Science student passionate about Cloud Computing, DevOps, AI and Full-Stack Development. I love learning by building practical solutions and exploring new technologies.</p>
+  <div class="buttons">
+   <a class="btn primary" href="#projects">Explore Projects <i class="fa-solid fa-arrow-right"></i></a>
+   <a class="btn" href="#contact">Contact Me <i class="fa-regular fa-paper-plane"></i></a>
+  </div>
+  <div class="socials">
+   <a href="https://github.com/subalakshmi-817" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+   <a href="https://linkedin.com/in/suba-lakshmi-804126329" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+   <a href="mailto:subalakshmikumar817@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+  </div>
+ </div>
+ <div class="visual reveal">
+  <div class="ring"></div>
+  <div class="profile">
+   <div class="avatar">SK</div>
+   <h2>Subalakshmi K.</h2>
+   <p>COMPUTER SCIENCE ENGINEERING</p>
+   <div class="stats">
+    <div><strong>Cloud</strong><small>FOCUS</small></div>
+    <div><strong>DevOps</strong><small>BUILD</small></div>
+    <div><strong>AI</strong><small>EXPLORE</small></div>
+   </div>
+  </div>
+  <div class="float-icon f1"><i class="fa-brands fa-docker"></i></div>
+  <div class="float-icon f2"><i class="fa-brands fa-linux"></i></div>
+  <div class="float-icon f3"><i class="fa-solid fa-code"></i></div>
+  <div class="float-icon f4"><i class="fa-solid fa-cloud"></i></div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="kicker">01 / ABOUT ME</div>
+ <h2 class="section-title">A curious mind. <span class="gradient">A builder's mindset.</span></h2>
+ <p class="section-desc">I believe in learning by building, experimenting and solving real-world problems.</p>
+ <div class="about-grid">
+  <div class="card reveal">
+   <p>I'm pursuing B.E. Computer Science and Engineering at Sree Sakthi Engineering College, Karamadai, Coimbatore. My interests include Linux administration, CI/CD automation, containers, cloud infrastructure and AI-powered applications. I continuously improve my skills through hands-on projects.</p>
+   <div class="chips"><span class="chip">Problem Solving</span><span class="chip">Continuous Learning</span><span class="chip">Teamwork</span><span class="chip">Creativity</span></div>
+  </div>
+  <div class="card reveal">
+   <div class="kicker">CURRENT FOCUS</div>
+   <div class="chips">
+    <span class="chip">Linux Administration</span><span class="chip">Jenkins CI/CD</span>
+    <span class="chip">Docker</span><span class="chip">AWS</span>
+    <span class="chip">AI Applications</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="kicker">02 / MY TOOLKIT</div>
+ <h2 class="section-title">Technologies I <span class="gradient">explore.</span></h2>
+ <p class="section-desc">A growing toolkit across programming, infrastructure, automation and development.</p>
+ <div class="grid">
+  <div class="card reveal"><i class="fa-brands fa-linux"></i><h3>Linux & Scripting</h3><p>Ubuntu, Bash, system monitoring, user and service management.</p></div>
+  <div class="card reveal"><i class="fa-brands fa-docker"></i><h3>DevOps & CI/CD</h3><p>Git, GitHub, Jenkins, Docker and deployment workflows.</p></div>
+  <div class="card reveal"><i class="fa-solid fa-cloud"></i><h3>Cloud Computing</h3><p>AWS fundamentals, cloud infrastructure and deployment concepts.</p></div>
+  <div class="card reveal"><i class="fa-solid fa-code"></i><h3>Programming</h3><p>Python, C, C++, Java and JavaScript fundamentals.</p></div>
+  <div class="card reveal"><i class="fa-solid fa-layer-group"></i><h3>Full Stack</h3><p>HTML, CSS, React, Flask, Node.js and Supabase.</p></div>
+  <div class="card reveal"><i class="fa-solid fa-chart-line"></i><h3>Monitoring & AI</h3><p>Prometheus, Grafana, psutil, Streamlit and Ollama.</p></div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="kicker">03 / SELECTED BUILDS</div>
+ <h2 class="section-title">Ideas into <span class="gradient">projects.</span></h2>
+ <p class="section-desc">Some of my academic and hands-on projects. Explore my GitHub for source code and updates.</p>
+ <div class="grid">
+  <article class="card reveal">
+   <div class="project-tag">AI / FULL STACK</div><i class="fa-solid fa-wand-magic-sparkles"></i>
+   <h3>AI Internship Recommendation</h3>
+   <p>A student and recruiter portal concept with AI-assisted internship recommendations.</p>
+   <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Supabase</span></div>
+   <a class="project-link" href="https://github.com/subalakshmi-817/Ai-Intetrsnhip-Recommendation" target="_blank">VIEW PROJECT ↗</a>
+  </article>
+  <article class="card reveal">
+   <div class="project-tag">MACHINE LEARNING</div><i class="fa-solid fa-graduation-cap"></i>
+   <h3>Student Performance Predictor</h3>
+   <p>A regression-based application to explore student data and predict academic performance.</p>
+   <div class="chips"><span class="chip">Python</span><span class="chip">Scikit-learn</span><span class="chip">Streamlit</span></div>
+   <a class="project-link" href="https://github.com/subalakshmi-817/student-performance-predictor" target="_blank">VIEW PROJECT ↗</a>
+  </article>
+  <article class="card reveal">
+   <div class="project-tag">AI / OBSERVABILITY</div><i class="fa-solid fa-gauge-high"></i>
+   <h3>SmartOps-AI</h3>
+   <p>An experimental operations dashboard combining system metrics, monitoring and a local AI component.</p>
+   <div class="chips"><span class="chip">Flask</span><span class="chip">React</span><span class="chip">Prometheus</span><span class="chip">Grafana</span></div>
+   <a class="project-link" href="https://github.com/subalakshmi-817" target="_blank">EXPLORE GITHUB ↗</a>
+  </article>
+  <article class="card reveal">
+   <div class="project-tag">LINUX / AUTOMATION</div><i class="fa-solid fa-rotate"></i>
+   <h3>Self-Healing Linux Infrastructure</h3>
+   <p>A hands-on project exploring Linux service monitoring and automated recovery actions.</p>
+   <div class="chips"><span class="chip">Linux</span><span class="chip">Bash</span><span class="chip">Automation</span></div>
+   <a class="project-link" href="https://github.com/subalakshmi-817" target="_blank">EXPLORE GITHUB ↗</a>
+  </article>
+  <article class="card reveal">
+   <div class="project-tag">SYSTEM MONITORING</div><i class="fa-solid fa-heart-pulse"></i>
+   <h3>System Health Monitor</h3>
+   <p>A Linux-focused project to inspect CPU, memory and system resource usage.</p>
+   <div class="chips"><span class="chip">Python</span><span class="chip">Linux</span><span class="chip">psutil</span></div>
+   <a class="project-link" href="https://github.com/subalakshmi-817" target="_blank">EXPLORE GITHUB ↗</a>
+  </article>
+  <article class="card reveal">
+   <div class="project-tag">DEVOPS / CI-CD</div><i class="fa-solid fa-boxes-stacked"></i>
+   <h3>Jenkins + Docker Deployment</h3>
+   <p>Practice projects covering Git integration, Jenkins pipelines and container deployment.</p>
+   <div class="chips"><span class="chip">Jenkins</span><span class="chip">Docker</span><span class="chip">GitHub</span></div>
+   <a class="project-link" href="https://github.com/subalakshmi-817" target="_blank">EXPLORE GITHUB ↗</a>
+  </article>
+ </div>
+</section>
+
+<section id="journey">
+ <div class="kicker">04 / MY JOURNEY</div>
+ <h2 class="section-title">Learning in <span class="gradient">public.</span></h2>
+ <div class="card reveal">
+  <div class="timeline">
+   <div class="timeline-item">
+    <div class="kicker">EDUCATION · EXPECTED 2028</div>
+    <h3>B.E. Computer Science and Engineering</h3>
+    <p>Sree Sakthi Engineering College, Karamadai, Coimbatore.</p>
+   </div>
+   <div class="timeline-item">
+    <div class="kicker">INTERNSHIP EXPERIENCE</div>
+    <h3>Linux System Administration & DevOps</h3>
+    <p>Internship experience at Ayantrix Solution.</p>
+   </div>
+   <div class="timeline-item">
+    <div class="kicker">CERTIFICATIONS & LEARNING</div>
+    <h3>Cloud, Programming & Emerging Technologies</h3>
+    <p>Learning through NPTEL Cloud Computing, AWS Cloud Foundations, Python, C/C++, Data Analytics and Generative AI coursework.</p>
+   </div>
+   <div class="timeline-item">
+    <div class="kicker">ONGOING</div>
+    <h3>Projects & Continuous Improvement</h3>
+    <p>Practising Linux, Git, Jenkins, Docker, monitoring and AI-integrated development.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="kicker">05 / CONTACT</div>
+ <h2 class="section-title">Let's build something <span class="gradient">meaningful.</span></h2>
+ <p class="section-desc">Have an opportunity, project idea or just want to connect? I'd be happy to hear from you.</p>
+ <div class="contact-grid">
+  <div class="card reveal">
+   <h3>Get in touch</h3>
+   <a class="contact-link" href="mailto:subalakshmikumar817@gmail.com"><i class="fa-regular fa-envelope"></i> subalakshmikumar817@gmail.com</a>
+   <a class="contact-link" href="https://linkedin.com/in/suba-lakshmi-804126329" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn Profile</a>
+   <a class="contact-link" href="https://github.com/subalakshmi-817" target="_blank"><i class="fa-brands fa-github"></i> GitHub Profile</a>
+  </div>
+  <div class="card reveal">
+   <div class="kicker">MY MINDSET</div>
+   <h2 style="font-size:29px;margin:20px 0">Curiosity drives<br><span class="gradient">every commit.</span></h2>
+   <p>From Linux terminals to AI-powered ideas, I'm on a journey to understand, create and improve — one project at a time.</p>
+   <div class="chips"><span class="chip">#Cloud</span><span class="chip">#DevOps</span><span class="chip">#AI</span><span class="chip">#FullStack</span></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="container">© <span id="year"></span> Subalakshmi K. · Built with curiosity.</div></footer>
+
+<script>
+const menuBtn=document.getElementById("menuBtn");
+const nav=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>nav.classList.toggle("open"));
+nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>nav.classList.remove("open")));
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("show");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
